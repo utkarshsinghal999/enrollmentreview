@@ -1,6 +1,6 @@
 # Enrollment Review Workbench
 
-A single-page application for operations specialists to review, inspect, and decide on enrollment submissions that need human attention.
+A single-page application for operations specialists to review, inspect, and decide on enrollment submissions
 
 ## Requirements
 
